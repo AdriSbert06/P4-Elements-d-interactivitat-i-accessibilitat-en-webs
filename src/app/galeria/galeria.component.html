@@ -1,31 +1,112 @@
-<h1>IMATGES DE LES SÈRIES SEGONS LA GENERACIÓ:</h1>
+<section class="min-h-screen bg-gradient-to-b from-yellow-50 to-blue-50 px-6 py-12">
 
-<div class="flex grid-cols-3">
-    <article>
-        <p>Pikachu i Ash</p>
-        <img src="/galeria/pkm_foto1.avif" alt="foto ash i pikachu introductoria" width="400" height="300"
-        loading="lazy">
-    </article>
-    
-    <article>
-        <p>Pokémon (1º y 2º generación, 1997-2001)</p>
-        <img src="/galeria/pkm_gen1.avif" alt="foto de la serie pkm de la gen 1 i 2" width="400" height="300"
-        loading="lazy">
-    </article>
+    <h2 class="mb-10 text-center text-3xl font-extrabold text-blue-900 md:text-4xl">
+        IMATGES DE LES SÈRIES SEGONS LA GENERACIÓ
+    </h2>
 
-    <article>
-        <p>Pokémon: Advance Generation (3º generación, 2002-2005)</p>
-        <img src="/galeria/pkm_gen3.avif" alt="foto de la serie pkm de la gen 1 i 2" width="400" height="300"
-        loading="lazy">
-    </article>
+    <div class="mx-auto grid max-w-6xl grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
 
-    <article>
-        <p>Pokémon Blanco y negro (5º generación, 2010-2012)</p>
-        <img src="/galeria/pkm_gen5.avif" alt="foto de la serie pkm de la gen 1 i 2" width="400" height="300"
-        loading="lazy">
-    </article>
+        <article class="flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-lg transition duration-300 motion-reduce:transition-none hover:-translate-y-2 hover:shadow-2xl">
+            <p class="flex min-h-20 items-center justify-center bg-yellow-400 p-4 text-center font-bold text-blue-950">
+                Pikachu i Ash
+            </p>
+            <picture class="flex flex-1">
+                <source type="image/avif" srcset="/galeria/pkm_foto1.avif 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px">
+                <source type="image/webp" srcset="/galeria/pkm_foto1.webp 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px">
+                <img src="/galeria/pkm_foto1.webp"
+                    width="800" height="450"
+                    alt="Ash i Pikachu mirant cap a l'horitzó amb un cel blau de fons"
+                    loading="eager"
+                    class="h-full min-h-64 w-full object-cover">
+            </picture>
+        </article>
 
+        <article class="flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-lg transition duration-300 motion-reduce:transition-none hover:-translate-y-2 hover:shadow-2xl">
+            <p class="flex min-h-20 items-center justify-center bg-yellow-400 p-4 text-center font-bold text-blue-950">
+                Pokémon (1a i 2a generació, 1997-2001)
+            </p>
+            <picture class="flex flex-1">
+                <source type="image/avif" srcset="/galeria/pkm_gen1.avif 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px">
+                <source type="image/webp" srcset="/galeria/pkm_gen1.webp 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px">
+                <img src="/galeria/pkm_gen1.webp"
+                    width="800" height="450"
+                    alt="Misty, Ash amb Pikachu i Brock en un bosc, amb Togepi als braços de Misty"
+                    loading="eager"
+                    class="h-full min-h-64 w-full object-cover">
+            </picture>
+        </article>
 
-    
+        <article class="flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-lg transition duration-300 motion-reduce:transition-none hover:-translate-y-2 hover:shadow-2xl">
+            <p class="flex min-h-20 items-center justify-center bg-yellow-400 p-4 text-center font-bold text-blue-950">
+                Pokémon: Advance Generation (3a generació, 2002-2005)
+            </p>
+            <picture class="flex flex-1">
+                <source type="image/avif" srcset="/galeria/pkm_gen3.avif 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px">
+                <source type="image/webp" srcset="/galeria/pkm_gen3.webp 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px">
+                <img src="/galeria/pkm_gen3.webp"
+                    width="800" height="450"
+                    alt="Brock, Ash amb Pikachu, May i Max posant junts davant d'uns edificis"
+                    loading="eager"
+                    class="h-full min-h-64 w-full object-cover">
+            </picture>
+        </article>
 
-</div>
+        <article class="flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-lg transition duration-300 motion-reduce:transition-none hover:-translate-y-2 hover:shadow-2xl">
+            <p class="flex min-h-20 items-center justify-center bg-yellow-400 p-4 text-center font-bold text-blue-950">
+                Pokémon Negre i Blanc (5a generació, 2010-2012)
+            </p>
+            <picture class="flex flex-1">
+                <source type="image/avif" srcset="/galeria/pkm_gen5.avif 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px">
+                <source type="image/webp" srcset="/galeria/pkm_gen5.webp 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px">
+                <img src="/galeria/pkm_gen5.webp"
+                    width="800" height="450"
+                    alt="Iris, Ash amb Pikachu i Cilan celebrant a l'aire lliure"
+                    loading="lazy"
+                    class="h-full min-h-64 w-full object-cover">
+            </picture>
+        </article>
+
+        <article class="flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-lg transition duration-300 motion-reduce:transition-none hover:-translate-y-2 hover:shadow-2xl">
+            <p class="flex min-h-20 items-center justify-center bg-yellow-400 p-4 text-center font-bold text-blue-950">
+                Pokémon Sol i Lluna (7a generació, 2016-2019)
+            </p>
+            <picture class="flex flex-1">
+                <source type="image/avif" srcset="/galeria/pkm_gen7.avif 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px">
+                <source type="image/webp" srcset="/galeria/pkm_gen7.webp 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px">
+                <img src="/galeria/pkm_gen7.webp"
+                    width="800" height="450"
+                    alt="Ash i els seus companys d'Alola formant un cercle amb una llum brillant al centre"
+                    loading="lazy"
+                    class="h-full min-h-64 w-full object-cover">
+            </picture>
+        </article>
+
+        <article class="flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-lg transition duration-300 motion-reduce:transition-none hover:-translate-y-2 hover:shadow-2xl">
+            <p class="flex min-h-20 items-center justify-center bg-yellow-400 p-4 text-center font-bold text-blue-950">
+                Viatges Pokémon (8a generació, 2019-2023)
+            </p>
+            <picture class="flex flex-1">
+                <source type="image/avif" srcset="/galeria/pkm_gen8.avif 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px">
+                <source type="image/webp" srcset="/galeria/pkm_gen8.webp 800w"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 384px">
+                <img src="/galeria/pkm_gen8.webp"
+                    width="800" height="450"
+                    alt="Goh, Ash amb Pikachu i Chloe amb Scorbunny i Yamper sobre un fons de colors"
+                    loading="lazy"
+                    class="h-full min-h-64 w-full object-cover">
+            </picture>
+        </article>
+
+    </div>
+</section>

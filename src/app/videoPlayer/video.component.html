@@ -1,5 +1,26 @@
-<video controls preload="none" width="640" height="360">
-    <source src="/video/videoplayback.mp4" type="video/mp4">
-    <source src="/video/videoplayback.webm" type="video/mp4">
-    El teu navegador no admet vídeos HTML5.
-</video>
+<section class="bg-gradient-to-b from-blue-50 to-yellow-50 px-6 py-12">
+
+    <div class="mx-auto max-w-4xl rounded-2xl bg-white p-8 shadow-xl">
+
+        <h2 class="mb-8 text-center text-3xl font-extrabold text-blue-900">
+            VÍDEO DE POKÉMON
+        </h2>
+
+        <div class="overflow-hidden rounded-xl border-4 border-yellow-400 shadow-lg">
+
+            <video controls preload="metadata" class="w-full">
+                <source src="/video/videoplayback.mp4" type="video/mp4">
+                <source src="/video/videoplayback.webm" type="video/webm">
+                <track kind="captions" src="/video/subtitolsVideo.vtt"
+                    srclang="ca" label="Català" default>
+                El teu navegador no admet vídeos HTML5.
+            </video>
+
+        </div>
+
+        <p class="mt-5 text-center text-gray-600">
+            Gaudeix d'aquest vídeo del món Pokémon!
+        </p>
+
+    </div>
+</section>
