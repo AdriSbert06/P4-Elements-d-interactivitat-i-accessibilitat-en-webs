@@ -1,0 +1,33 @@
+<h2>Afegeix el teu Pokémon</h2>
+
+<label>Nom del Pokémon:</label>
+<input
+  type="text"
+  #nom
+  placeholder="Ex: Pikachu"
+  (input)="nomPokemon.set(nom.value)"
+>
+
+<label>Tipus:</label>
+<input
+  type="text"
+  #tipus
+  placeholder="Ex: Elèctric"
+  (input)="tipusPokemon.set(tipus.value)"
+>
+
+<label>HP:</label>
+<input
+  type="number"
+  #hp
+  placeholder="Ex: 100"
+  (input)="hpPokemon.set(+hp.value)"
+>
+
+<!-- Component fill -->
+<app-dades
+  [nom]="nomPokemon()"
+  [tipus]="tipusPokemon()"
+  [hp]="hpPokemon()"
+  (confirmar)="mostrarPokemon($event)">
+</app-dades>
