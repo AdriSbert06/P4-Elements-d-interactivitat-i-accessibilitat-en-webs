@@ -1,0 +1,25 @@
+/*S'IMPLEMENTA EL @media I EL .galeria */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 24px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+
+@media (max-width: 900px) {
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
